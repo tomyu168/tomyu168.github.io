@@ -25381,9 +25381,6 @@ claybuildup对脖颈做了加厚构造了颈部渐变轮廓。
   empty-cells: show;
 }
 
- table tr:nth-child(2n) {
-  background-color: #f7f7f7;
-}
 
  table th,
  table td {
@@ -25566,9 +25563,7 @@ claybuildup对脖颈做了加厚构造了颈部渐变轮廓。
 <p>当玩家进入书记办公室，系统先检查书记的位置和当前活动。如果书记不在，秘书可以告知其预计返回时间，玩家可以预约、等待或离开。</p>
 <p><strong>一个必须写入PRD的细节：NPC的时间和位置不能因为玩家打开对话框而停止。</strong> 对话可以暂停或放慢游戏时间，但应由玩家控制，不能让NPC在每次交谈时自动变成永远有空。</p>
 <h3 id="1-8-对话和行动系统"><a href="#1-8-对话和行动系统" class="headerlink" title="1.8 对话和行动系统"></a><strong>1.8 对话和行动系统</strong></h3><p>玩家自由输入：</p>
-<blockquote>
 <p>我认为目前工业园区的发展方向有问题，你怎么看？</p>
-</blockquote>
 <p>AI不能只返回一段文字，还应判断玩家是否提出了一个可执行的行动。</p>
 <p>例如：</p>
 <ul>
@@ -25842,9 +25837,7 @@ claybuildup对脖颈做了加厚构造了颈部渐变轮廓。
 </ul>
 <p><strong>因此，绝对不能让AI成为游戏世界的最终控制者。</strong></p>
 <p>我建议采用一个原则：</p>
-<blockquote>
 <p>世界规则由程序控制，人物思想和表达由AI生成，人物行动由程序审核。</p>
-</blockquote>
 <h3 id="1-每个NPC有自己的固定身份边界"><a href="#1-每个NPC有自己的固定身份边界" class="headerlink" title="1. 每个NPC有自己的固定身份边界"></a><strong>1. 每个NPC有自己的固定身份边界</strong></h3><p>比如区委书记：</p>
 <ul>
 <li><p>职务和权限是固定的。</p>

@@ -25371,7 +25371,44 @@ claybuildup对脖颈做了加厚构造了颈部渐变轮廓。
   <entry>
     <title>2026-12-20-官场模拟游戏制作1</title>
     <url>/2026/12/26/2026-12-20/</url>
-    <content><![CDATA[<html><head></head><body><p>最近听说chatgpt astra6.3怎么神乎其神，打算试试看能做点什么，大概暂时想到有这么些。在付费会员之前，我想先用免费版chatgpt看一下这些项目要开展大概多少钱，具体怎么做，做了之后会得到什么，大概要做多久。我会详细看过各个项目之后再决定做的顺序或者说考虑做别的，或者干脆不做。这篇讲官场模拟。</p>
+    <content><![CDATA[<html><head><style>
+ table {
+  width: 100%;
+  max-width: 65em;
+  border: 1px solid #dedede;
+  margin: 15px auto;
+  border-collapse: collapse;
+  empty-cells: show;
+}
+
+ table tr:nth-child(2n) {
+  background-color: #f7f7f7;
+}
+
+ table th,
+ table td {
+  border: 1px solid #ddd;
+  height: 25px;
+  vertical-align: middle;
+  font-size: 10px;
+  padding: 0 10px;
+}
+
+ table th {
+  border-top: 1px solid #ddd;
+  border-bottom: 0px solid #ddd;
+  border-left: 1px solid #ddd !important;
+  border-right: 1px solid #ddd !important;
+  vertical-align: middle;
+  font-weight: bold;
+  text-align: center;
+  background: rgba(158,188,226,0.2);
+}
+
+
+</style>
+
+</head><body><p>最近听说chatgpt astra6.3怎么神乎其神，打算试试看能做点什么，大概暂时想到有这么些。在付费会员之前，我想先用免费版chatgpt看一下这些项目要开展大概多少钱，具体怎么做，做了之后会得到什么，大概要做多久。我会详细看过各个项目之后再决定做的顺序或者说考虑做别的，或者干脆不做。这篇讲官场模拟。</p>
 <p>我一开始完全没有概念，于是先让chatgpt自己谈谈看法</p>
 <p><img src="/2026/12/26/2026-12-20/2026-12-20/dfc5956debbe563dce5e66a91c9d709d_MD5.jpeg"></p>
 <span id="more"></span>
@@ -25830,6 +25867,9 @@ claybuildup对脖颈做了加厚构造了颈部渐变轮廓。
 <p>Astra不能直接说：</p>
 <p>“好的，已经安排好了。”</p>
 <p>它应该先向游戏引擎提出一个行动请求：</p>
+<figure class="highlight json hljs"><figcaption><span>行动请求</span></figcaption><table><tbody><tr><td class="code"><pre><span class="line"></span><br><span class="line"><span class="hljs-punctuation">{</span></span><br><span class="line">  <span class="hljs-attr">"action_type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"request_policy_analysis"</span><span class="hljs-punctuation">,</span></span><br><span class="line">  <span class="hljs-attr">"subject"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"industrial_park"</span><span class="hljs-punctuation">,</span></span><br><span class="line">  <span class="hljs-attr">"target_npc"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npc_deputy_district_head_01"</span><span class="hljs-punctuation">,</span></span><br><span class="line">  <span class="hljs-attr">"parameters"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span></span><br><span class="line">    <span class="hljs-attr">"topic"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"industrial_park_development_direction"</span><span class="hljs-punctuation">,</span></span><br><span class="line">    <span class="hljs-attr">"urgency"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"normal"</span></span><br><span class="line">  <span class="hljs-punctuation">}</span></span><br><span class="line"><span class="hljs-punctuation">}</span></span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+
 <p>游戏引擎检查：</p>
 <ul>
 <li><p>玩家是否有权安排这个会面。</p>
